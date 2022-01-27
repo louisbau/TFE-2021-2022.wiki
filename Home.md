@@ -85,6 +85,6 @@
 
 * [Louis]()
 
-# Ressoures
+# Ressources
 
 * [Sources]()
