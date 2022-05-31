@@ -16,8 +16,7 @@
 
 * [Présentation du client]()
 * [Utilisateurs cibles]()
-* [Réunions client]()
-* [Notes réunions client]()
+
 
 # Backlog
 
@@ -58,10 +57,6 @@
 
 * [Sécurisation]()
 
-# Liens avec les autres cours
-
-* [Devops]()
-* [RSE]()
 
 # GDPR
 
@@ -71,9 +66,6 @@
 
 * [Manuel d'installation]()
 
-# Résumés personnels
-
-* [Louis]()
 
 # Ressources
 
