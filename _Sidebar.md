@@ -21,8 +21,6 @@
 # Backlog
 
 * [Users Stories]()
-* [Description US]()
-* [Users Stories personnelles]()
 * [Tâches techniques]()
 * [API]()
 
@@ -40,7 +38,7 @@
 # Architecture / Schémas
 
 * [Arborescences](https://github.com/louisbau/TFE-2021-2022/wiki/Arborescences)
-* [Schémas Server]()
+* [Schémas Server](https://github.com/louisbau/TFE-2021-2022/wiki/Sh%C3%A9ma-server)
 * [Architecture et Schémas  DB](https://github.com/louisbau/TFE-2021-2022/wiki/Architecture-DB)
 
 # Testing
