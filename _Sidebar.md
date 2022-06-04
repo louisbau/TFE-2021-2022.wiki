@@ -6,10 +6,6 @@
 # Projet
 
 * [Présentation du projet](https://github.com/louisbau/TFE-2021-2022/wiki)
-* [Maquettes]()
-* [Contraintes techniques]()
-* [Solutions alternative]()
-* [Outil]()
 * [Liens](https://github.com/louisbau/TFE-2021-2022/wiki/Liens)
 
 # Client
