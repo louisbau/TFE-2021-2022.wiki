@@ -1,4 +1,5 @@
 # Sujet : 
+![opentalk_logo](https://user-images.githubusercontent.com/64044016/172001158-2ca87db1-4ea0-4b70-88d5-844cd6976573.jpg)
 
 Le sujet de mon TFE pour la clôture de mon cursus à l’EPHEC en technologie de l’informatique de 2021 à 2022 est le suivant :
 
