@@ -41,7 +41,7 @@
 # Architecture / Schémas
 
 * [Arborescences](https://github.com/louisbau/TFE-2021-2022/wiki/Arborescences)
-* [Server]()
+* [Schémas Server]()
 * [Architecture et Schémas  DB](https://github.com/louisbau/TFE-2021-2022/wiki/Architecture-DB)
 
 # Testing
