@@ -9,3 +9,5 @@ Cette application mobile intègre une messagerie instantanée permettant la comm
 
 
 L’application est actuellement disponible sur Apple Store sous le nom de **OpenTalk App**.
+
+Créateur : Louis Bauchau
