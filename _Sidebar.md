@@ -14,8 +14,8 @@
 
 # Client
 
-* [Présentation du client]()
-* [Utilisateurs cibles]()
+* [Client]()
+
 
 
 # Backlog
@@ -35,16 +35,13 @@
 
 # Technologies
 
-* [Backend]()
-* [Frontend]()
-* [Base de données]()
-* [SERVER OVH]()
+* [Technologie](https://github.com/louisbau/TFE-2021-2022/wiki/Technologie)
+
 
 # Architecture / Schémas
 
 * [Arborescences](https://github.com/louisbau/TFE-2021-2022/wiki/Arborescences)
-* [Choix du Linter]()
-* [Architecture et Schémas Backend]()
+* [Server]()
 * [Architecture et Schémas  DB](https://github.com/louisbau/TFE-2021-2022/wiki/Architecture-DB)
 
 # Testing
