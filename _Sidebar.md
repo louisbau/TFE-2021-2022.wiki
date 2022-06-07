@@ -55,7 +55,7 @@
 
 # Installation
 
-* [Manuel d'installation]()
+* [Manuel d'installation](https://github.com/louisbau/TFE-2021-2022/blob/main/README.md)
 
 
 # Ressources
