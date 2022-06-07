@@ -7,7 +7,7 @@
 
 * [Présentation du projet](https://github.com/louisbau/TFE-2021-2022/wiki)
 * [Méthodologie travail]()
-* [Difficulté rencontré]()
+* [Difficulté rencontré](https://github.com/louisbau/TFE-2021-2022/wiki/Difficult%C3%A9-rencontr%C3%A9)
 
 # Client
 
