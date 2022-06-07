@@ -1,48 +1,34 @@
-- Une attaque DDOs 
+Pour la réalisation de mon application, j’ai dû mettre en place une sécurisation importante dans le cadre d’un projet open source où la transparence du code augmente les risques.
 
-Une attaque DDoS vise à rendre un serveur, un service ou une infrastructure indisponible. L'attaque peut prendre différentes formes : une saturation de la bande passante du serveur pour le rendre injoignable, un épuisement des ressources système de la machine, l'empêchant ainsi de répondre au trafic légitime.
+## Je vais donc commencer par lister les attaques possibles au niveau du projet.
 
-L’attaque DOS peut également devenir une attaque DDOS (Distributed Denial of Service) si le pirate utilise un réseau zombie.
+### SQL Injections :
+Est une attaque qui exploite les failles de sécurité des applications. Le but étant de modifier la requête SQL afin d’obtenir ou de modifier des données dans la base de données. Ces requêtes vont permettre aux pirates d’avoir accès à un grand nombre d’informations sensibles telles que des mots de passe ou des informations personnelles. Ils peuvent aussi compromettre les informations de la base de données et donc impacter les sites web.
 
-- Une attaque (brute force) sur le mot de passe
 
-Les attaques par brute force consistent à trouver un mot de passe ou une clé en testant successivement toutes les combinaisons possibles. Cette méthode est en général considérée comme la plus simple concevable. Elle permet de casser tout mot de passe en un temps fini indépendamment de la protection utilisée, mais le temps augmente avec la longueur du mot de passe.
+### Une attaque DDOs (Distributed Denial of Service)
+Ce type d’attaque vise à rendre des infrastructures réseau indisponibles. Elle consiste en l’envoi d’un nombre important de requêtes, elle peut prendre différentes formes :
+▪ Une attaque qui vise l’épuisement des ressources système du service, ce qui rend le service incapable de répondre aux requêtes ;
+▪ Une attaque qui vise l’indisponibilité du service en saturant sa bande passante ;
+- Une attaque brute force (sur le mot de passe).
+Les attaques par brute force consistent à trouver un mot de passe ou une clé en testant successivement toutes les combinaisons possibles. Cette méthode est fortement utilisée car elle est relativement simple et accessible. La durée de cette attaque dépend de la longueur du mot de passe ainsi que sa complicité (majuscule, caractère spéciaux, …).
+### Usurpation d’identité ou le spoofing
+L'usurpation d'identité est un type de cyberattaque qui emploie de diverses manières la falsification d'identité (spoof). Les informations principales usurpées sont les suivantes : les adresses électroniques, les numéros de téléphone et les adresses IP. Toutes ces informations peuvent être utilisées comme moyen d’accès à un service.
+### Une attaque sur un port non utilisé ouvert
+Un service dans une infrastructure réseau possède une multitude de ports nécessaires à la communication, la plupart de ces ports sont ouverts par default, ce qui offre une plus grande surface d’attaque et de vulnérabilité sur ce service. De plus, des commandes spécifiques acceptent leur visualisation depuis l’extérieur ce qui permet aux pirates d’espionner et d’analyse le réseau.
+19
 
-- Une attaque sur un port non utilisé
+## Quelles sont les mesures mises en place pour diminuer ces risques d’attaque ?
 
-Durant la configuration du serveur, nous utilisons différents services qui nécessitent l'utilisation de ports spécifiques pour leurs utilisations. Les ports qui n'ont pas utilités devront être fermés afin d'éviter des attaques sur ces ports non utiliser.
+### Firewall :
+L’utilisation d’un firewall en IPv6 qui permet le contrôle du trafic entrant et sortant du serveur. Je l’ai configuré pour qu’il n’accepte que les informations provenant des ports utilisés (ssh, Nginx, base de données)
 
-- Usurpation d’identité 
+### Changement de mots de passe :
+J’ai effectué le changement des mots de passe de tous les services possédant un mot de passe par défaut (root, debian, OVH, …)
 
-L'usurpation d'identité est un type de cyberattaque qui emploie de diverses manières la falsification d'identité (spoof). C'est pour cela que nous utilisons toute connexion à notre Serveur en SSH pour notre confidentialité, intégrité et authentification.
+### Sécurisation de la base de données :
+Pour ce qui est de la sécurisation de la base de données, j’ai fait en sorte que la base de données ne soit accessible que par un seul service spécifique qui est lui-même sécurisé au niveau des appels qu’il peut effectuer.
 
-- SQL Injections : 
-
-Type de stratégie que les pirates peuvent utiliser pour s'approprier les codes du site web d'une victime. Le but étant d'injecter le codes SQL de la victime dans son propre flux de données, ils modifient donc les demandes SQL. Ils ne peuvent pas avoir l'accès direct à la base de données mais ils peuvent faire des requêtes sur le serveur web et serveur va donc faire des requêtes à la base de données. C'est grâce çà cela qu'ils peuvent communiquer de mauvaises informations au serveur web et au serveur SQL, pour enfin obtenir des informations depuis la base de données.
-#### *Quelles sont les mesures mise en place ?*
-- FireWall
-- Changement de mots de passe
-- Sécurisation de la base de données
-
-Pour ce qui est de la sécurisation de la base de données nous avons tout d'abord créer un USER qui ne possède que les doits dont il a besoin et pour cela nous avons effectués les commandes suivantes.
-
-- Securisation des mots de passe 
-
-Pour la sécurité des mots de passe nous utilisons le module bcrypt de NodeJS afin de hasher nos mots de passe dans la base de données 
-
-- SSL
-
-Pour la génération de notre certificat SSL nous avons utilisés Let’s Encrypt qui permet de le faire gratuitement et facilement grâce à son logiciel Certbot qui automatise la plupart des étapes requises.
-
-- Modifier le port d’écoute par défaut du service SSH
-
-L’une des premières actions à effectuer sur votre serveur est de configurer le service SSH en changeant le port d’écoute. Il est défini sur le port 22 par défaut. Par conséquent, les tentatives de piratage de serveurs par des robots cibleront ce port. La modification de ce paramètre à l’aide d’un autre port est une mesure simple pour renforcer la protection de votre serveur contre les attaques automatisées.
-
-- Utilisation de Fail2Ban
-
-Fail2ban bloque les adresses IP appartenant à des hôtes qui tentent de casser la sécurité du système, pendant une période configurable (mise en quarantaine).
-
-Il lit les logs de divers services (SSH, Apache, FTP…) à la recherche d'erreurs d'authentification répétées et ajoute une règle iptables pour bannir l'adresse IP de la source.
-
-Il permet de ralentir les attaques par force brute, ainsi que les attaques par déni de service.
-
+### Au niveau du chiffrement des informations personnelles :
+Pour la sécurité des mots de passe, j’ai utilisé le module Bcrypt combiné avec du salt qui permet un chiffrement du mot de passe.
+Au niveau des échanges entre les utilisateurs, j’ai donné la possibilité aux utilisateurs de communiquer grâce à un système END 2 END encryption pour protéger les communications de bout en bout. Pour ce faire, j’ai utilisé le module crypto.js, qui se trouve au niveau de mon application mobile. Le fonctionnement de ce système fonctionne de la façon suivante :
