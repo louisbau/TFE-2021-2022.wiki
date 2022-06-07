@@ -31,4 +31,24 @@ Pour ce qui est de la sécurisation de la base de données, j’ai fait en sorte
 
 ### Au niveau du chiffrement des informations personnelles :
 Pour la sécurité des mots de passe, j’ai utilisé le module Bcrypt combiné avec du salt qui permet un chiffrement du mot de passe.
-Au niveau des échanges entre les utilisateurs, j’ai donné la possibilité aux utilisateurs de communiquer grâce à un système END 2 END encryption pour protéger les communications de bout en bout. Pour ce faire, j’ai utilisé le module crypto.js, qui se trouve au niveau de mon application mobile. Le fonctionnement de ce système fonctionne de la façon suivante :
+Au niveau des échanges entre les utilisateurs, j’ai donné la possibilité aux utilisateurs de communiquer grâce à un système END 2 END encryption pour protéger les communications de bout en bout. Pour ce faire, j’ai utilisé le module crypto.js, qui se trouve au niveau de mon application mobile. Le fonctionnement de ce système fonctionne de la façon suivante : 
+
+
+![image](https://user-images.githubusercontent.com/64044016/172312943-84de53f2-911c-4939-937e-e1c5d8cfd679.png)
+
+Utilisation de HTTPS et donc obtention d’un certificat SSL :
+Pour la génération du certificat SSL, j’ai utilisé Let’s Encrypt pour obtenir un certificat SSL. A cet effet, j’ai utilisé Certbot qui me permet de récupérer un certificat valide.
+
+### Modifier le port d’écoute par défaut du service SSH :
+La première action effectuée a été de modifier le SSH par défaut sur le VPS OVH. Il est défini sur le port 22 par défaut. Par conséquent, cette modification évite les attaques par défaut des pirates et rend la sécurisation du serveur beaucoup plus importante. C’est une modification simple et efficace qui devrait être effectuée par défaut.
+
+### Utilisation et l’installation de Fail2Ban
+Fail2ban bloque les adresses IP qui effectuent des actions de connexion répétées infructueuses et procède à des bannissements avec des règles définies. Il ralentit les attaques par force brute, ainsi que les attaques par déni de service.
+
+## Grâce à ces mesures prises, j’ai pu constater que je solutionnais plusieurs vulnérabilités de la liste des OWAPS5 :
+
+1) A01_2021-Broken Access Control
+2) A02_2021-Cryptographic_Failures
+3) A03_2021-Injection
+4) A07_2021-Identification_and_Authentication_Failures
+
