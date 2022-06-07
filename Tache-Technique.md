@@ -26,4 +26,10 @@
 - Rédiger des commentaires 
 - Stocker le token de connexion dans secureStore de Expo
 - Mettre en place le système de chiffrement bout a bout
-- 
+- Mettre en place des fixture
+- Créer un logo pour l'App
+- Répondre au review d'Apple
+- Générer les différents documents en lien au RGPD
+- Sécuriser l'accès a la DB
+- ....
+
