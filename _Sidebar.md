@@ -31,6 +31,8 @@
 
 * [Technologie](https://github.com/louisbau/TFE-2021-2022/wiki/Technologie)
 
+# Déploiement
+* [Déploiement](https://github.com/louisbau/TFE-2021-2022/wiki/D%C3%A9ploiement)
 
 # Architecture / Schémas
 
