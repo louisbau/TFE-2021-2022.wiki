@@ -1,6 +1,14 @@
-### *Justification du choix d’une application mobile* 
 
+## Technologies utilisées
+Pour ce TFE, les technologies utilisées sont les suivantes :
 
+Au niveau du développement mobile, j’ai utilisé le langage de programmation React Native en combinaison avec Expo, principalement développé sur IOS avec un simulateur.
+
+Au niveau de la base de données, j’ai utilisé MySQL mais j’aurais très bien pu utiliser une autre base de données relationnelle. Cette base de données est créée et gérée grâce à Sequelize et Docker.
+
+Au niveau serveur, j’ai utilisé Node Js avec Express comme langage backend et un ORM, Sequelize pour gérer la base de données. De plus, j’utilise nginx comme serveur web pour effectuer mes requêtes HTTPS et accéder à mon server Node JS depuis mon application mobile. Enfin, j’utilise un VPS de chez OVH ainsi qu’un nom domaine lié à un DNNSEC.
+
+## *Justification du choix d’une application mobile* 
 Les raisons du l’utilisation d’une application mobile pour mon projet, sont les suivantes :
 
 - Tous les étudiants ne possèdent pas un ordinateur personnel, cependant la situation inverse existe aussi et c’est pour cela que j’ai choisis de choisir React Native qui pourrais permettre au projet d’etre déployer sur le web
@@ -37,7 +45,20 @@ Mais encore, au niveau de déploiement du server backend, j’ai décidé utilis
 ### *Justification du choix d’utilisé EXPO*
 
 C’est un Framework qui permet de créer des applications natives sur Android et IOS à l’aide de React (qui se base sur du javascript). Il permet donc un développement multiplateforme et rapide pour la création d’une application mobile. Ce Framework open source a été créer et développer par Facebook en 2015. C’est un langage fortement utilisé. 
-###
+
+
+### Justification du choix d’utiliser GitHub :
+
+Les deux acteurs majeurs d’hébergement et de gestion de code source sont GitLab et GitHub.
+
+J’ai choisi de travailler avec GitHub qui est la solution la plus connue du marché, choisie par le plus grand nombre d’utilisateurs surtout pour les projets open source. En outre, la masse de développeurs sur la plateforme apporte un enrichissement permanent de celle-ci.
+
+GitHub a un meilleur référentiel au niveau des projets et est considérée comme la plateforme la plus performante et la plus stable.
+
+### Justification du choix d’utiliser Postman :
+
+« Cette interface graphique est utilisée par de nombreux développeurs. Elle facilite la construction de nos requêtes. C’est donc l’outil idéal pour tester des API sans devoir utiliser de code. »
+
 ### *Liste des outils, langages et modules utilisés*
 
 Liste des outils et langages 
