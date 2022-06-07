@@ -1,20 +1,17 @@
 # Bibliographie
+## Source project
 
-- https://www.youtube.com/watch?v=_eFad7AGWdM&list=PLY3ncAV1dSVDBVPIKBlaRJGAniKRA37Zc&index=1
-- https://www.asapdevelopers.com/build-a-react-native-login-app-with-node-js-backend/
-- https://www.bezkoder.com/node-js-express-sequelize-mysql/
+- A. (2020, 29 octobre). NGINX with Docker and Node.js — a Beginner’s guide - Ashwin. Medium. Consulté le 4 avril 2022, à l’adresse https://ashwin9798.medium.com/nginx-with-docker-and-node-js-a-beginners-guide-434fe1216b6b
+- Async Storage | Async Storage. (s. d.). Async Storage. Consulté le 2 avril 2022, à l’adresse https://react-native-async-storage.github.io/async-storage/
+- B. (2021a, septembre 2). Dockerize Node.js Express and MySQL example - Docker Compose. BezKoder. Consulté le 4 avril 2022, à l’adresse https://www.bezkoder.com/docker-compose-nodejs-mysql/
+- B. (2021b, novembre 10). Node.js Rest APIs example with Express, Sequelize & MySQL. BezKoder. Consulté le 2 avril 2022, à l’adresse https://www.bezkoder.com/node-js-express-sequelize-mysql/
+- Cherrier, N. (2021, 6 octobre). Comment configurer HTTPS avec Nginx, Let&#x27 ; s Encrypt et Docker. Mindsers Blog. Consulté le 4 avril 2022, à l’adresse https://mindsers.blog/fr/post/configurer-https-nginx-docker-lets-encrypt/
+- Fernandez, A. (2021, 28 juin). Build a React Native Login app with Node.js Backend. Asap Developers. Consulté le 2 avril 2022, à l’adresse https://www.asapdevelopers.com/build-a-react-native-login-app-with-node-js-backend/
+- notJust․dev. (2021, août 13). Build a Secure Realtime Chat App in React Native (tutorial for beginners) 🔴. YouTube. Consulté le 4 mars 2022, à l’adresse https://www.youtube.com/watch?v=_eFad7AGWdM&list=PLY3ncAV1dSVDBVPIKBlaRJGAniKRA37Zc&index=1
+- npm : react-native-dotenv. (2021, 13 décembre). Npm. Consulté le 2 avril 2022, à l’adresse https://www.npmjs.com/package/react-native-dotenv
 
-- https://react-native-async-storage.github.io/async-storage/
 
-- https://www.npmjs.com/package/react-native-dotenv
-
-- https://mindsers.blog/fr/post/configurer-https-nginx-docker-lets-encrypt/
-
-
-- https://www.bezkoder.com/docker-compose-nodejs-mysql/
-
-- https://ashwin9798.medium.com/nginx-with-docker-and-node-js-a-beginners-guide-434fe1216b6b
-
+## Source projet et rapport
 
 - Kus, A. (2016, 18 mars). 5 types of Git workflows that will help you deliver better code. Buddy. Consulté le 14 mai 2022, à l’adresse https://buddy.works/blog/5-types-of-git-workflows
 - App Store Review Guidelines - Apple Developer. (2022, 6 juin). Apple Developer. Consulté le 2 juin 2022, à l’adresse https://developer.apple.com/app-store/review/guidelines
