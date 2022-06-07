@@ -9,34 +9,39 @@ Au niveau de la base de données, j’ai utilisé MySQL mais j’aurais très bi
 Au niveau serveur, j’ai utilisé Node Js avec Express comme langage backend et un ORM, Sequelize pour gérer la base de données. De plus, j’utilise nginx comme serveur web pour effectuer mes requêtes HTTPS et accéder à mon server Node JS depuis mon application mobile. Enfin, j’utilise un VPS de chez OVH ainsi qu’un nom domaine lié à un DNNSEC.
 
 ## *Justification du choix d’une application mobile* 
-Les raisons du l’utilisation d’une application mobile pour mon projet, sont les suivantes :
 
-- Tous les étudiants ne possèdent pas un ordinateur personnel, cependant la situation inverse existe aussi et c’est pour cela que j’ai choisis de choisir React Native qui pourrais permettre au projet d’etre déployer sur le web
-- Il me semblait aussi important pour moi de créer un projet open source sur une application mobile, ce qui n’est pas très répondue.
-- Je voulais aussi développer mes compétences de développement au niveau des langage liée au plateforme mobile et donc renforcer mes compétences en tant que développeur full stack
-- L’application mobile touche plus le publique cible du projet
-- …
+J’ai retenu le choix d’une application mobile pour mon projet car :
+- L’application mobile peut s’installer sur un téléphone mais aussi être consultée via une page web ;
+- L’application mobile touche plus le public cible du projet ;
+- Je voulais aussi développer mes compétences de développement au niveau des langages liés aux plateformes mobile et donc renforcer mes compétences en tant que développeur full stack ;
+- Il me semblait aussi important de créer un projet open source sur une application mobile, ce qui n’est pas très répandu.
+
 ### *Justification du choix d’utilisé React Native*  
 
-Pour la réalisation de l’application mobile, j’ai choisi d’utilisé le Framework de Facebook, React Native car il possède de nombreuse qualité qui sont parfaitement adapté au projet que j’ai réalisé. Cette un langage Cross-Plateforme, tant utilisable sur iOS que Android, ce qui permet un gain de temps de développement. Noté aussi que react native peut aussi être disponible sur le web. React Native est un Framework très performant et donc parfait pour une application mobile qui demande pas mal de ressource. C’est aussi un projet open source et donc tout à fait en accord avec le projet en lui-même.  
+Pour la réalisation de l’application mobile, j’ai choisi d’utiliser le Framework de Facebook, React Native car il possède de nombreuses qualités qui sont parfaitement adaptées au projet que j’ai réalisé. C’est un langage Cross-Plateforme, tant utilisable sur iOS que Android, ce qui permet un gain de temps de développement. A noter aussi que React Native peut aussi être disponible sur le web. React Native est un Framework très performant et donc parfait pour une application mobile qui demande beaucoup de ressources. C’est aussi un projet open source et donc tout à fait en accord avec le projet en lui-même.
+
+J’ai associé à l’utilisation de React Native, le langage de programmation Typescript qui améliore et sécurise la production du code, il s’agit d’une syntaxe plus stricte que le React Native. 
 
 
 ### *Justification du choix d’utilisé Node Js*
 
-Ensuite au niveau de la gestion des appels et de la base de données, j’ai choisi d’utilisé le langage de programmation, Node Js pour la partie backend. C’est un langage performant qui permet la mise en place et la gestion de nombreuse base données garce a des outils tel que Sequelize (ORM), qui va permettre aux clients intéressés de choisir la base de données adéquats sans faire énormément de modification au niveau du code 
+Au niveau de la gestion des appels et de la base de données, j’ai choisi d’utiliser le langage de programmation Node Js pour la partie backend. C’est un langage performant de mise en place et de gestion de nombreuses bases données grâce à des outils tel que Sequelize (un ORM), qui va permettre aux clients intéressés de choisir la base de données adéquate sans faire trop de modifications au niveau du code.
 
-En ce qui concerne le backend du site web nous avons décidé d'utiliser le nodeJS car nous connaissons tous le langage javascript et donc la prise en main de NodeJs sera très simplifiée. De plus, NodeJs est très efficace en ce qui concerne le traitement de nombreuses requêtes simultanée et les gères très efficacement.
+Node.js est très efficace en ce qui concerne le traitement de nombreuses requêtes simultanées et les gère de manière optimale, c’est un des acteurs majeurs du marché. En plus, Node.js permet l’utilisation d’Express qui rend plus efficace et flexible les applications web et mobile.
 
-Tout cela est due à sa conception asynchrone qui permet d'éviter les attentes et d'ainsi lancer plusieurs requêtes en parallèles.
-
-Finalement, nous pouvons considérer que cette technologie est "fiable" car elle est utilisée par des géants du web tels que Netflix, Uber, Ebay ou encore la Nasa.
+L’API de mon projet est divisée en 10 routes principales qui correspondent chacune à une table de la base de données qui est gérée et générée grâce à Sequelize.
 
 A changer cette merde 
 
 
 ### *Justification du choix d’utilisé MySQL*
 
-Enfin j’ai décidé d’utiliser pour ce projet une base de données relationnelle, Mysql, qui est un service en partie open source (ce documenté), qui est facile à mettre en place et qui utilise SQL. Néanmoins, les clients potentiels sont libre d’utilisé d’autre base de données peut être plus adéquats à leur situation (ce qui est possible grâce à Sequelize). Il m’a aussi sembler plus adéquats d’utiliser une base de données relationnelles ou mise en place de relation entre les donner est primordiale
+J’ai choisi d’utiliser pour ce projet une base de données relationnelles, Mysql, qui est un service en partie open source, qui est facile à mettre en place et qui utilise SQL.
+
+Néanmoins, les clients potentiels sont libres d’utiliser d’autres bases de données correspondant peut être plus à leur situation (ce qui est possible grâce à Sequelize).
+
+Il m’a aussi semblé plus approprié d’utiliser une base de données relationnelles ou la mise en place de relation entre les données est primordiale.
+De plus, l’outil Workbensh de MySQL permet une visualisation efficace des données et la rédaction de pré requêtes SQL.
 
 ### *Justification du choix d’utilisé NGINX*
 
@@ -44,7 +49,7 @@ Mais encore, au niveau de déploiement du server backend, j’ai décidé utilis
 
 ### *Justification du choix d’utilisé EXPO*
 
-C’est un Framework qui permet de créer des applications natives sur Android et IOS à l’aide de React (qui se base sur du javascript). Il permet donc un développement multiplateforme et rapide pour la création d’une application mobile. Ce Framework open source a été créer et développer par Facebook en 2015. C’est un langage fortement utilisé. 
+Expo est un Framework qui permet de concevoir des projets natifs sur IOS et Android à l’aide de React Native. Il offre donc un développement multiplateforme et rapide pour la création d’une application mobile. Ce Framework open source a été créé et développé par Facebook en 2015. C’est un langage fortement utilisé. Il permet émulation d’appareil mobile ainsi qu’un déploiement efficace sur les plateformes mobile.
 
 
 ### Justification du choix d’utiliser GitHub :
