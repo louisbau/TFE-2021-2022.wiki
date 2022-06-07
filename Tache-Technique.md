@@ -1,1 +1,29 @@
-# 
+# Liste des tache technique
+
+- Créer installation du serveur Node js
+- Créer installation du React Native sur EXPO
+- Créer la base de donnée
+- Mettre en place Sequilize
+- Mettre en place docker compose
+- Mettre en place Nginx
+- obtenir un certificats SSL
+- Mettre en place un fail2ban
+- Mettre en place un firewall
+- Modifier le le port SSH
+- Créer les diffèrent Dockerfile
+- Effectuer le déploiement sur l'Apple store
+- Mettre en place Typescript coté React Native
+- Mettre en place les test coté backend et frontend
+- Modifier les mots de passe du serveur OVH
+- Créer l'api Backend
+- Créer les tables de la base de donnée
+- Mettre en place une beta de l'application
+- Sécurisé l'API grâce à JWT
+- Mettre en place un algorithme de chiffrement des mots de passes
+- Créer un compte Apple développer
+- Rédiger la documentation pour le projet Open source
+- Rédiger la documentation de l'API
+- Rédiger des commentaires 
+- Stocker le token de connexion dans secureStore de Expo
+- Mettre en place le système de chiffrement bout a bout
+- 
