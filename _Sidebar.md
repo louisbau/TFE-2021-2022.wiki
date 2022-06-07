@@ -62,6 +62,9 @@
 
 * [Manuel d'installation](https://github.com/louisbau/TFE-2021-2022/blob/main/README.md)
 
+# Remerciement
+
+* [Remerciement](https://github.com/louisbau/TFE-2021-2022/wiki/Remerciement)
 
 # Ressources
 
