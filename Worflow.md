@@ -1,20 +1,16 @@
 
 ## Workflow : 
 
-Le principe de base du workflow de branche par fonctionnalité est que 3 type de branche vont être crée, une branche main, une branche dev qui vient la branch main et les branches Features qui vont être crées pour chaque fonctionnalité (ou user stores) qui est développée depuis la branche dev. Grâce à cette encapsulation, plusieurs développeurs peuvent travailler aisément sur une même fonctionnalité sans modifier la base de code principale.
+Le principe de base du workflow par branche est composé de 3 types de branche, une branche Master, une branche Develop et les branches Features.
+La branche master va contenir le code source qui va être utilisé pour le déploiement de l’application.
+La branche de Develop quant à elle, va contenir le code source composé des nouvelles fonctionnalités créées et testées.
+Enfin, les branches Feature vont être crées afin de réaliser les user stories et les tâches techniques.
+Les branches rendent possible le développement des fonctionnalités de manière isolée.
+Le merging des branches va être effectué grâce à des pull request qui vont être reviewé s’il ont été effectués par d’autres contributeurs. Les autres contributeurs ont ainsi la possibilité d'examiner les changements réalisés ainsi que les changements proposés.
 
-Les branches permettent non seulement de développer des fonctionnalités de manière isolée, mais aussi de discuter des changements grâce aux pulls request.
-Une fois qu'un développeur a terminé de travailler sur une fonctionnalité, il fait directement un merge de la nouvelle fonctionnalité dans la branche dev.
-Les autres développeurs ont ainsi la possibilité d'examiner les changements avant que ceux-ci ne soient intégrés à la base de code principale.
+Cependant, dans le cadre de ce développement, je n’ai pas eu l’occasion de travailler avec des contributeurs et par conséquent j’ai effectué moi-même les pull request ainsi que la création des nouvelles branches liées aux nouvelles fonctionnalités.
 <br></br>
 
 ![image](https://github.com/ematthewephec/ProjetIntegration/blob/App-GUI/photos/gitflow.png)<br></br>
 
 
-
-
-
-
-# Choix : 
-
-Nous avons opté pour ce workflow car il permet à chacun développer de travailler en autonomie, ce workflow nous permet aussi de s'organiser ensemble sur nos fonctionnalités, il encourage aussi la collaboration avec les autres développer de l'équipe par le biais de pull request et revues de merge, de voir l'état d'avancement du projet, de plus les autres développer peuvent avoir accès à nos commit pour nous aider ou exploiter le code.
