@@ -21,7 +21,7 @@
 # Backlog
 
 * [Users Stories](https://github.com/louisbau/TFE-2021-2022/wiki/User-Stories)
-* [Tâches techniques]()
+* [Tâches techniques](https://github.com/louisbau/TFE-2021-2022/wiki/Tache-Technique)
 * [API](https://github.com/louisbau/TFE-2021-2022/wiki/Api)
 
 
